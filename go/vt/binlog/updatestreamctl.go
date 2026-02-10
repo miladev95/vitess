@@ -246,7 +246,7 @@ func (updateStream *UpdateStreamImpl) StreamKeyRange(ctx context.Context, positi
 	streamCtx, cancel := context.WithCancel(ctx)
 	i := updateStream.streams.Add(cancel)
 	defer updateStream.streams.Delete(i)
-
+  
 	return bls.Stream(streamCtx)
 }
 
